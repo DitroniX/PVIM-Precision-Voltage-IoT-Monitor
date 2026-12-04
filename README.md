@@ -83,7 +83,7 @@ This project is planned to be updated and launched on [KickStarter](https://www.
 
 ## **Further Information**
 
-Additional information, and other technical details on this project, maybe found in the related repository pages.
+Additional information, and other technical details on this project, may be found in the related repository pages.
 
 **Repository Folders**
 
