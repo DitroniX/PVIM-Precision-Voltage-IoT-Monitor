@@ -75,6 +75,9 @@ PVIM Beta PCB Input Options and filtering
 
 ## **Purchase**
 
+<p align="center"><a href="https://ditronix.net/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/DitroniX%20Shop.png" alt="DitroniX Shop" width="49%"></a> <a href="https://www.ebay.co.uk/usr/ditronixuk"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/eBay%20Shop.png" alt="DitroniX eBay Store" width="49%"></a></p>
+
+
 Our STEM SDK boards and accessories are available from our online shop on [eBay](https://www.ebay.co.uk/usr/ditronixuk) 
 
 ## **KickStarter**
