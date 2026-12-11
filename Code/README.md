@@ -1,3 +1,18 @@
+<!-- ditronix-code-index -->
+## Example index
+
+Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
+
+| Folder | Contents |
+| --- | --- |
+| [PVIM-1 Test Code DCV IN Voltage](PVIM-1_Test_Code_DCV_IN_Voltage/) | Arduino sketches. |
+| [PVIM-1 Test Code NTC Temperature](PVIM-1_Test_Code_NTC_Temperature/) | Arduino sketches. |
+| [PVIM-1 Test Code OLED](PVIM-1_Test_Code_OLED/) | Arduino sketches. |
+| [PVIM-1 Test Code RGB LED](PVIM-1_Test_Code_RGB_LED/) | Arduino sketches. |
+| [PVIM-1 Test Code Wifi](PVIM-1_Test_Code_Wifi/) | Arduino sketches. |
+| [PVIM 1 Test Code I2C Scanner EEPROM](PVIM_1_Test_Code_I2C_Scanner_EEPROM/) | Arduino sketches. |
+<!-- /ditronix-code-index -->
+
 **PVIM ESP32 AD7606 Precision Voltage IoT Monitor SDK Board**
 
 ------------
@@ -53,4 +68,3 @@ Electronics Engineer | Software Developer | R&D Support | RF Engineering | Produ
 Life is one long exciting learning curve, help others by setting the seed to knowledge.
 
 ![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
-
