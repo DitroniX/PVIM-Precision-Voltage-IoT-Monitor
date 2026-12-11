@@ -3,14 +3,31 @@
 
 Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
 
-| Folder | Contents |
+### Metering and calibration
+
+| Example or folder | What it provides |
 | --- | --- |
-| [PVIM-1 Test Code DCV IN Voltage](PVIM-1_Test_Code_DCV_IN_Voltage/) | Arduino sketches. |
-| [PVIM-1 Test Code NTC Temperature](PVIM-1_Test_Code_NTC_Temperature/) | Arduino sketches. |
-| [PVIM-1 Test Code OLED](PVIM-1_Test_Code_OLED/) | Arduino sketches. |
-| [PVIM-1 Test Code RGB LED](PVIM-1_Test_Code_RGB_LED/) | Arduino sketches. |
-| [PVIM-1 Test Code Wifi](PVIM-1_Test_Code_Wifi/) | Arduino sketches. |
-| [PVIM 1 Test Code I2C Scanner EEPROM](PVIM_1_Test_Code_I2C_Scanner_EEPROM/) | Arduino sketches. |
+| [PVIM-1 Test Code DCV IN Voltage](PVIM-1_Test_Code_DCV_IN_Voltage/) | Read and report the scaled DC voltage input. |
+
+### Inputs, outputs and I²C peripherals
+
+| Example or folder | What it provides |
+| --- | --- |
+| [PVIM-1 Test Code NTC Temperature](PVIM-1_Test_Code_NTC_Temperature/) | Read and calculate temperature from the NTC input. |
+| [PVIM-1 Test Code RGB LED](PVIM-1_Test_Code_RGB_LED/) | Exercise the addressable RGB LED output. |
+| [PVIM 1 Test Code I2C Scanner EEPROM](PVIM_1_Test_Code_I2C_Scanner_EEPROM/) | Scan the I²C bus and check the EEPROM example for stored data operations. |
+
+### Communications
+
+| Example or folder | What it provides |
+| --- | --- |
+| [PVIM-1 Test Code Wifi](PVIM-1_Test_Code_Wifi/) | Scan for nearby Wi-Fi networks and report them to serial. |
+
+### Display and storage
+
+| Example or folder | What it provides |
+| --- | --- |
+| [PVIM-1 Test Code OLED](PVIM-1_Test_Code_OLED/) | Exercise the OLED display and verify the output shown. |
 <!-- /ditronix-code-index -->
 
 **PVIM ESP32 AD7606 Precision Voltage IoT Monitor SDK Board**
