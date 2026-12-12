@@ -1,3 +1,49 @@
+# PVIM Precision Voltage Monitor datasheets and design information
+
+<!-- ditronix-resource-guide -->
+
+Hardware reference files, component documents and design graphics available in this folder.
+
+[PVIM Precision Voltage Monitor documentation](https://ditronix.github.io/projects/pvim/) · [Certification](../Certification/README.md)
+
+## Schematics and system overviews (PDF)
+
+- [PVIM ESP32 AD7606 SDK 1.2304.101 Beta - Schematic](PVIM%20ESP32%20AD7606%20SDK%201.2304.101%20Beta%20-%20Schematic.pdf)
+
+## Datasheets, manuals and reference PDFs
+
+- [AD7606 7606-6 7606-4 Datasheet (Annotated)](AD7606_7606-6_7606-4%20Datasheet%20%28Annotated%29.pdf)
+- [ADS7606 8CH Datasheet](ADS7606%208CH%20Datasheet.pdf)
+- [AMS1117 Datasheet](AMS1117%20Datasheet.pdf)
+- [AP63203WU-7 3v3 2A 32V Datasheet](AP63203WU-7%203v3%202A%2032V%20Datasheet.pdf)
+- [AT24C32-64 EEPROM Datasheet](AT24C32-64%20EEPROM%20Datasheet.pdf)
+- [BWU.FL-IPEX Datasheet](BWU.FL-IPEX%20Datasheet.pdf)
+- [CH340 USB UART Interface Datasheet](CH340%20USB%20UART%20Interface%20Datasheet.PDF)
+- [ESP32-WROOM-32E Datasheet](ESP32-WROOM-32E%20Datasheet.pdf)
+- [LM2576HVS Datasheet](LM2576HVS%20Datasheet.pdf)
+- [LM2576HVS-5.0 TR Fixed 5V DC-DC Datasheet CH](LM2576HVS-5.0_TR%20Fixed%205V%20DC-DC%20Datasheet%20CH.pdf)
+
+## Board graphics and illustrations
+
+- [PVIM ESP32 AD7606 SDK 1.2304.101 Beta -  3.5mm Terminal](PVIM%20ESP32%20AD7606%20SDK%201.2304.101%20Beta%20-%20%203.5mm%20Terminal.jpg)
+- [PVIM ESP32 AD7606 SDK 1.2304.101 Beta -  Base Board](PVIM%20ESP32%20AD7606%20SDK%201.2304.101%20Beta%20-%20%20Base%20Board.jpg)
+- [PVIM ESP32 AD7606 SDK 1.2304.101 Beta -  OLED 3.5mm Terminal](PVIM%20ESP32%20AD7606%20SDK%201.2304.101%20Beta%20-%20%20OLED%203.5mm%20Terminal.jpg)
+- [PVIM ESP32 AD7606 SDK 1.2304.101 Beta -  OLED](PVIM%20ESP32%20AD7606%20SDK%201.2304.101%20Beta%20-%20%20OLED.jpg)
+- [PVIM ESP32 AD7606 SDK 1.2304.101 Beta -  Terminal U.FL Pigtails SMA](PVIM%20ESP32%20AD7606%20SDK%201.2304.101%20Beta%20-%20%20Terminal%20U.FL%20Pigtails%20SMA.jpg)
+- [PVIM ESP32 AD7606 SDK 1.2304.101 Beta -  U.FL Pigtails SMA](PVIM%20ESP32%20AD7606%20SDK%201.2304.101%20Beta%20-%20%20U.FL%20Pigtails%20SMA.jpg)
+- [PVIM ESP32 AD7606 SDK 1.2304.101 Beta - 3.5mm](PVIM%20ESP32%20AD7606%20SDK%201.2304.101%20Beta%20-%203.5mm.jpg)
+- [PVIM ESP32 AD7606 SDK 1.2304.101 Beta - 3D Angled](PVIM%20ESP32%20AD7606%20SDK%201.2304.101%20Beta%20-%203D%20Angled.png)
+- [PVIM ESP32 AD7606 SDK 1.2304.101 Beta - 3D](PVIM%20ESP32%20AD7606%20SDK%201.2304.101%20Beta%20-%203D.png)
+- [PVIM ESP32 AD7606 SDK 1.2304.101 Beta - Bottom 3D](PVIM%20ESP32%20AD7606%20SDK%201.2304.101%20Beta%20-%20Bottom%203D.png)
+- [PVIM ESP32 AD7606 SDK 1.2304.101 Beta - Mixed Input Connectors Filter RC](PVIM%20ESP32%20AD7606%20SDK%201.2304.101%20Beta%20-%20Mixed%20Input%20Connectors%20Filter%20RC.jpg)
+- [PVIM ESP32 AD7606 SDK 1.2304.101 Beta - Mixed Input Connectors Full](PVIM%20ESP32%20AD7606%20SDK%201.2304.101%20Beta%20-%20Mixed%20Input%20Connectors%20Full.jpg)
+- [PVIM ESP32 AD7606 SDK 1.2304.101 Beta - Mixed Input Connectors](PVIM%20ESP32%20AD7606%20SDK%201.2304.101%20Beta%20-%20Mixed%20Input%20Connectors.jpg)
+- [PVIM ESP32 AD7606 SDK 1.2304.101 Beta - Schematic](PVIM%20ESP32%20AD7606%20SDK%201.2304.101%20Beta%20-%20Schematic.png)
+- [PVIM ESP32 AD7606 SDK 1.2304.101 Beta - Terminal Blocks](PVIM%20ESP32%20AD7606%20SDK%201.2304.101%20Beta%20-%20Terminal%20Blocks.jpg)
+- [PVIM ESP32 AD7606 SDK GPIOs](PVIM%20ESP32%20AD7606%20SDK%20GPIOs.png)
+
+## Repository notes
+
 **PVIM ESP32 AD7606 Precision Voltage IoT Monitor SDK Board**
 
 ------------
@@ -7,7 +53,7 @@ This folder contains applicable datasheets and PVIM design information.
 
 
 
-## **Further Information**
+#### **Further Information**
 
 Additional information, and other technical details on this project, may be found in the related repository pages.
 
@@ -23,26 +69,6 @@ Additional information, and other technical details on this project, may be foun
  - **Discussions** *(Related Repository User Discussion Forum)*
  - **Issues** *(Related Repository Technical Issues and Fixes)*
 
-***
+---
 
-We value our Customers, Users of our designs and STEM Communities, all over the World . Should you have any other questions, or feedback to share to others, please feel free to:
-
-* Visit the related [Project](https://github.com/DitroniX?tab=repositories) *plus the related* **Discussions** and **Wiki** Pages.  See tab in each separate repository.
-* **Project Community Information** can be found at https://www.hackster.io/DitroniX
-* [DitroniX.net Website - Contact Us](https://ditronix.net/contact/)
-* **Twitter**: [https://twitter.com/DitroniX](https://twitter.com/DitroniX)
-* [Supporting the STEM Projects - BuyMeACoffee](https://www.buymeacoffee.com/DitroniX)
-*  **LinkedIN**: [https://www.linkedin.com/in/g8puo/](https://www.linkedin.com/in/g8puo/)
-
-***Dave Williams, Maidstone, UK.***
-
-Electronics Engineer | Software Developer | R&D Support | RF Engineering | Product Certification and Testing | STEM Ambassador
-
-## STEM
-
-**Supporting [STEM Learning](https://www.stem.org.uk/)**
-
-Life is one long exciting learning curve, help others by setting the seed to knowledge.
-
-![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
-
+DitroniX · STEM technology for the community · PVIM Precision Voltage Monitor
