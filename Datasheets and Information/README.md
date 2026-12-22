@@ -1,14 +1,20 @@
 # PVIM Precision Voltage Monitor datasheets and design information
 
+<!-- schematic-pdf-table:start -->
+## Schematic PDF downloads
+
+The colour PDF helps distinguish signals and connections when viewing the schematic on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and always use the drawing revision that matches your board.
+
+| Board revision | Colour PDF | BK (black) PDF |
+| --- | --- | --- |
+| 1.2304.101 | [Colour](PVIM%20ESP32%20AD7606%20SDK%201.2304.101%20Beta%20-%20Schematic.pdf) | Not Available |
+<!-- schematic-pdf-table:end -->
+
 <!-- ditronix-resource-guide -->
 
 Hardware reference files, component documents and design graphics available in this folder.
 
 [PVIM Precision Voltage Monitor documentation](https://ditronix.github.io/projects/pvim/) · [Certification](../Certification/README.md)
-
-## Schematics and system overviews (PDF)
-
-- [PVIM ESP32 AD7606 SDK 1.2304.101 Beta - Schematic](PVIM%20ESP32%20AD7606%20SDK%201.2304.101%20Beta%20-%20Schematic.pdf)
 
 ## Datasheets, manuals and reference PDFs
 
@@ -38,7 +44,6 @@ Hardware reference files, component documents and design graphics available in t
 - [PVIM ESP32 AD7606 SDK 1.2304.101 Beta - Mixed Input Connectors Filter RC](PVIM%20ESP32%20AD7606%20SDK%201.2304.101%20Beta%20-%20Mixed%20Input%20Connectors%20Filter%20RC.jpg)
 - [PVIM ESP32 AD7606 SDK 1.2304.101 Beta - Mixed Input Connectors Full](PVIM%20ESP32%20AD7606%20SDK%201.2304.101%20Beta%20-%20Mixed%20Input%20Connectors%20Full.jpg)
 - [PVIM ESP32 AD7606 SDK 1.2304.101 Beta - Mixed Input Connectors](PVIM%20ESP32%20AD7606%20SDK%201.2304.101%20Beta%20-%20Mixed%20Input%20Connectors.jpg)
-- [PVIM ESP32 AD7606 SDK 1.2304.101 Beta - Schematic](PVIM%20ESP32%20AD7606%20SDK%201.2304.101%20Beta%20-%20Schematic.png)
 - [PVIM ESP32 AD7606 SDK 1.2304.101 Beta - Terminal Blocks](PVIM%20ESP32%20AD7606%20SDK%201.2304.101%20Beta%20-%20Terminal%20Blocks.jpg)
 - [PVIM ESP32 AD7606 SDK GPIOs](PVIM%20ESP32%20AD7606%20SDK%20GPIOs.png)
 
@@ -49,9 +54,6 @@ Hardware reference files, component documents and design graphics available in t
 ------------
 
 This folder contains applicable datasheets and PVIM design information.
-
-
-
 
 #### **Further Information**
 
