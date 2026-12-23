@@ -12,7 +12,7 @@ Use this folder to explore the code and firmware for **PVIM Precision Voltage Mo
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/pvim/) · [Schematics](https://docs.ditronix.net/projects/pvim/Schematic-Diagrams) · [Discussions](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/discussions)
+[Project overview](https://docs.ditronix.net/projects/pvim/) · [Schematics](https://docs.ditronix.net/projects/pvim/Schematic-Diagrams) · [Board updates](https://docs.ditronix.net/projects/pvim/Updates) · [Discussions](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/discussions)
 <!-- /ditronix-guide-links -->
 
 ### Metering and calibration
