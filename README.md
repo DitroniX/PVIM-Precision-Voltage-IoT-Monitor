@@ -2,6 +2,12 @@
 
 UPDATE: 20th April 2026.  This evaluation board is in redesign.
 
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/pvim/) · [Code docs](https://docs.ditronix.net/code/PVIM-Precision-Voltage-IoT-Monitor/) · [Schematics](https://docs.ditronix.net/projects/pvim/Schematic-Diagrams) · [Discussions](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/discussions)
+<!-- /ditronix-guide-links -->
+
 This PVIM Board is a Precision, Eight Channel, Synchronous Data Acquisition board with Simultaneously Sampled Isolated Inputs.
 
 This project is planned to be updated and launched on **KickStarter in Q2 2025**.  Other information can be found on [Hackster.io](https://www.hackster.io/DitroniX/pvim-esp32-ad7606-precision-voltage-iot-monitor-sdk-board-acbe1f) 
